@@ -1,5 +1,7 @@
 # Hydra Genesis Engine — Multi-Agent Swarm Trading System
 
+[Open browser demo](https://fazal-hannan.netlify.app/hydra.html) · [Portfolio](https://fazal-hannan.netlify.app/)
+
 ## Browser demonstration
 
 A browser-native architecture walkthrough using transparent rule-based stand-ins for the Chart, RL and LLM specialists. Demonstrates 35/40/25 weighted consensus and four illustrative risk gates. The original neural/LLM models do not run in this demo.
