@@ -1,5 +1,11 @@
 # Hydra Genesis Engine — Multi-Agent Swarm Trading System
 
+## Browser demonstration
+
+A browser-native architecture walkthrough using transparent rule-based stand-ins for the Chart, RL and LLM specialists. Demonstrates 35/40/25 weighted consensus and four illustrative risk gates. The original neural/LLM models do not run in this demo.
+
+[Runnable browser source and instructions](docs/browser-demo/README.md).
+
 > **Genesis Architecture** — L1/L2 Fusion + Agentic Specialist Swarm
 
 ## Architecture Overview
